@@ -1,0 +1,1 @@
+After working on diagrams we delivered them to our professor and explained in details each of them. Now we are more focused on the design and implementation of our software and working on it. Our last meeting was last week. Next week we will gather again and discuss on further decisions.
